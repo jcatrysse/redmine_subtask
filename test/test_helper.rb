@@ -13,6 +13,12 @@ module RedmineSubtaskTestHelper
     role.add_permission!(:view_issue_description) if Redmine::AccessControl.permission(:view_issue_description)
   end
 
+  # Redmine without redmine_issue_templates, in a project that had its module on
+  def remove_issue_templates(project)
+    project.enable_module!(:issue_templates)
+    Redmine::Plugin.stubs(:installed?).with(:redmine_issue_templates).returns(false)
+  end
+
   def create_rule(attributes = {})
     Subtask.create!({:project_id => 1, :parent => 1, :child => 2, :default => false,
                      :auto => false, :inheritance => false}.merge(attributes))

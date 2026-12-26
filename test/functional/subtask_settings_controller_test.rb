@@ -22,6 +22,15 @@ class SubtaskSettingsControllerTest < Redmine::ControllerTest
     assert_select "form[action='/projects/1/subtask_settings/create']"
   end
 
+  def test_show_after_the_removal_of_issue_templates
+    remove_issue_templates(Project.find(1))
+    rule = create_rule
+    get :show, :params => {:project_id => 'ecookbook'}
+    assert_response :success
+    assert_select "form[action='/projects/ecookbook/subtask_settings/#{rule.id}']"
+    assert_select 'select[name=template]', 0
+  end
+
   def test_show_labels
     create_rule
     get :show, :params => {:project_id => 'ecookbook'}

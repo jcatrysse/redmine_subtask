@@ -15,7 +15,7 @@ class SubtaskSettingsController < ApplicationController
 
     @templates = Hash.new
 
-    if @subtasks.nil? or @project.enabled_module(:issue_templates).nil?
+    if @subtasks.nil? or !RedmineSubtask.issue_templates?(@project)
       return
     else
       @all_trackers.map{|tracker| tracker.id}.each do |child|

@@ -80,7 +80,7 @@ module RedmineSubtask
                 child.parent_issue_id=(parent.id)
                 child.tracker_id=(subtask.child)
                 child.description=('')
-                if parent.project.enabled_module(:issue_templates).present? and subtask.template.present?
+                if RedmineSubtask.issue_templates?(parent.project) and subtask.template.present?
                   if subtask.global
                     templates = global_templates(parent.project.id, subtask.child)
                   else

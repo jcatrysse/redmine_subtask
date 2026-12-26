@@ -32,7 +32,7 @@
         </td>
         <td>
           <div class="box tabular">
-          <% if !@project.enabled_module(:issue_templates).nil? %>
+          <% if RedmineSubtask.issue_templates?(@project) %>
             <% child_tracker = subtask.child %>
             <% child_templates = @templates[child_tracker] %>
             <%# global templates are numbered apart from project templates, so their value says which it is %>

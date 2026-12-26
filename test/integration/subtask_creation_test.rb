@@ -25,6 +25,15 @@ class SubtaskCreationTest < Redmine::IntegrationTest
     end
   end
 
+  def test_rule_with_a_template_after_the_removal_of_issue_templates
+    remove_issue_templates(Project.find(1))
+    create_rule(:auto => true, :template => 1)
+    log_user('jsmith', 'jsmith')
+    parent = create_issue
+    assert_nil flash[:error]
+    assert_equal [[2, 'Parent with subtasks', '']], parent.children.map {|child| [child.tracker_id, child.subject, child.description.to_s]}
+  end
+
   def test_new_issue_form_labels
     forced = create_rule(:auto => true)
     log_user('jsmith', 'jsmith')
