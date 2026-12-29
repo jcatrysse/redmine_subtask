@@ -11,6 +11,10 @@ class TranslationsTest < ActiveSupport::TestCase
     assert_equal({}, wrong.reject { |_, keys| keys.empty? })
   end
 
+  def test_the_module_and_its_permissions_have_a_text
+    assert_empty %w[permission_subtask_settings project_module_subtasks] - texts('en').keys
+  end
+
   private
 
   # Every text of this plugin in one language: { 'label_x' => 'X', 'label_y.one' => 'Y' }

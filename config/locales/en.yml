@@ -29,4 +29,6 @@ en:
     one: "The subtask could not be created: %{errors}"
     other: "%{count} subtasks could not be created: %{errors}"
   warning_subtask_exists: "Not created again, the issue already has this subtask: %{trackers}"
+  permission_subtask_settings: Subtask settings
+  project_module_subtasks: Subtasks
   

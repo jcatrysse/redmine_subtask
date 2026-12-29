@@ -29,3 +29,5 @@ nl:
     one: "De subtaak kon niet worden aangemaakt: %{errors}"
     other: "%{count} subtaken konden niet worden aangemaakt: %{errors}"
   warning_subtask_exists: "Niet opnieuw aangemaakt, het issue heeft deze subtaak al: %{trackers}"
+  permission_subtask_settings: Instellingen voor subtaken beheren
+  project_module_subtasks: Subtaken
