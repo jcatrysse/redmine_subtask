@@ -1,0 +1,31 @@
+# Dutch strings go here for Rails i18n
+nl:
+  subtask: Subtaak
+  notice_fail_create_subtask: Aanmaken van de subtaakregel is mislukt.
+  notice_successful_create_subtask: De subtaakregel is aangemaakt.
+  notice_fail_update_subtask: Wijzigen van de subtaakregel is mislukt.
+  notice_successful_update_subtask: De subtaakregel is gewijzigd.
+  notice_fail_delete_subtask: Verwijderen van de subtaakregel is mislukt.
+  notice_successful_delete_subtask: De subtaakregel is verwijderd.
+  permission_enable_auto_create_subtasks: Subtaken aanmaken
+  label_subtask_plural: Subtaken
+  label_subtask_rules: Regels voor subtaken
+  label_subtask_rule_new: Regel voor subtaken toevoegen
+  text_subtask_rule_parent: Bij het aanmaken van een issue met tracker
+  text_subtask_rule_child: een subtaak voorstellen met tracker
+  field_subtask_default: Subtaak standaard aanmaken
+  field_subtask_auto: Subtaak altijd aanmaken
+  field_subtask_inheritance: Ook toepassen op subprojecten
+  field_subtask_template: Sjabloon toepassen op subtaak
+  field_subtask_custom_fields: Vrije velden overnemen
+  label_subtask_create: Subtaken aanmaken
+  label_subtask_create_new: Nieuwe subtaken aanmaken
+  label_subtask_required: verplicht
+  label_subtask_existing:
+    zero: er bestaat er nog geen
+    one: er bestaat er al %{count}
+    other: er bestaan er al %{count}
+  error_subtask_not_created:
+    one: "De subtaak kon niet worden aangemaakt: %{errors}"
+    other: "%{count} subtaken konden niet worden aangemaakt: %{errors}"
+  warning_subtask_exists: "Niet opnieuw aangemaakt, het issue heeft deze subtaak al: %{trackers}"
