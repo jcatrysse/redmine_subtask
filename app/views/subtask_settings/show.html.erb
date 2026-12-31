@@ -1,7 +1,10 @@
+<% content_for :header_tags do %>
+  <%= stylesheet_link_tag 'subtask_settings', :plugin => 'redmine_subtask' %>
+<% end %>
 <% if @subtasks.first %>
 <span><strong><%= l(:label_subtask_rules) %>:</strong></span>
 <div class="box tabular">
-<table>
+<table class="subtask-rules">
 <% @subtasks.each do |subtask| %>
     <%= form_tag(update_subtask_path(@project, subtask.id), method: :put, class: "tabular") do %>
       <tr>
@@ -65,7 +68,7 @@
 <span><strong><%= l(:label_subtask_rule_new) %>:</strong></span>
 <%= form_tag(create_subtask_path(@project.id), method: :post, class: "tabular") do %>
 <div class="box tabular">
-<table>
+<table class="subtask-rules">
   <tr>
     <td>
       <div class="box tabular">

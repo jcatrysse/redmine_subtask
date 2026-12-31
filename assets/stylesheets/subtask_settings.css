@@ -1,0 +1,6 @@
+/* Below 900px, where Redmine shows its phone layout, the parts of a rule stand below each other */
+@media screen and (max-width: 899px) {
+  table.subtask-rules, table.subtask-rules tbody, table.subtask-rules tr, table.subtask-rules td { display: block; }
+  table.subtask-rules tr { margin-bottom: 1.5em; }
+  table.subtask-rules .box { margin-bottom: 4px; }
+}
