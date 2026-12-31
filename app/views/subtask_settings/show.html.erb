@@ -1,6 +1,7 @@
 <% content_for :header_tags do %>
   <%= stylesheet_link_tag 'subtask_settings', :plugin => 'redmine_subtask' %>
 <% end %>
+<%= title l(:label_subtask_plural) %>
 <% if @subtasks.first %>
 <span><strong><%= l(:label_subtask_rules) %>:</strong></span>
 <div class="box tabular">

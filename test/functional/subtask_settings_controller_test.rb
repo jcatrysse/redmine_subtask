@@ -52,6 +52,13 @@ class SubtaskSettingsControllerTest < Redmine::ControllerTest
     end
   end
 
+  def test_show_names_the_page_in_the_heading_and_the_browser_title
+    get :show, :params => {:project_id => 'ecookbook'}
+    assert_response :success
+    assert_select '#content h2', :text => 'Subtasks'
+    assert_select 'head title', :text => 'Subtasks - eCookbook - Redmine'
+  end
+
   def test_show_uses_an_svg_icon_for_delete
     create_rule
     get :show, :params => {:project_id => 'ecookbook'}
